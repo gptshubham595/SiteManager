@@ -1,0 +1,30 @@
+[
+  {
+    "id": "admin_1",
+    "username": "admin",
+    "password": "password123",
+    "role": "admin",
+    "name": "Main Admin"
+  },
+  {
+    "id": "user_1766330905016",
+    "name": "John Doe",
+    "username": "johndoe",
+    "password": "password123",
+    "role": "laborer"
+  },
+  {
+    "id": "user_1766332019452",
+    "name": "Sanjay",
+    "username": "sanjay",
+    "password": "password123",
+    "role": "laborer"
+  },
+  {
+    "id": "user_1766332025367",
+    "name": "PhonePe",
+    "username": "phonepe",
+    "password": "password123",
+    "role": "client"
+  }
+]
